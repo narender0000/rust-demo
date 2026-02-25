@@ -1,0 +1,7 @@
+[package]
+name = "ren-art"
+version = "0.1.0"
+authors=["naren"]
+edition = "2024"
+
+[dependencies]
