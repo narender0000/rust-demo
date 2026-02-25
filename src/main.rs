@@ -1,5 +1,5 @@
-use art::mix;
-use art::PrimaryColor;
+use ren_art::mix;
+use ren_art::PrimaryColor;
 // use art::kinds::PrimaryColor;
 // use art::utils::mix; //top level insteas
 
