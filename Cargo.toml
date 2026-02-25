@@ -4,7 +4,7 @@ version = "0.1.0"
 authors=["naren"]
 edition = "2024"
 
-[dependencies]
+
 description = "A simple library for mixing colors"
 license = "MIT"
 repository = "https://github.com/narender0000/rust-demo"
